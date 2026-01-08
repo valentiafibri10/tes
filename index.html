@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Soft Portfolio</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter (clean) + Poppins (soft) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Poppins', 'Inter', 'sans-serif'],
+            inter: ['Inter', 'sans-serif']
+          },
+          colors: {
+            soft: {
+              bg: '#FFFDFC',
+              light: '#FDEDED',
+              mid: '#FADADA',
+              deep: '#F5B8B8',
+            }
+          },
+          animation: {
+            'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+            'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite'
+          },
+          keyframes: {
+            fadeInUp: {
+              '0%': { opacity: '0', transform: 'translateY(20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FFFDFC;
+      color: #333;
+      font-family: 'Poppins', sans-serif;
+    }
+    .glass {
+      backdrop-filter: blur(10px);
+      background: rgba(255, 255, 255, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .btn-pink {
+      transition: all 0.3s ease;
+      border: 1px solid #F5B8B8;
+    }
+    .btn-pink:hover {
+      background: #F5B8B8;
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 16px rgba(245, 184, 184, 0.3);
+    }
+    .text-gradient-pink {
+      background: linear-gradient(90deg, #FADADA, #F5B8B8);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight: 700;
+    }
+  /* ... kode style sebelumnya ... */
+
+  /* Hide scrollbar for Chrome, Safari, Edge */
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  /* Hide scrollbar for Firefox */
+  .hide-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;     /* Firefox */
+  }
+  </style>
+</head>
+<body class="font-sans">
+
+  <!-- Header -->
+  <header class="py-6 px-6 md:px-12 border-b border-soft-light">
+    <div class="flex justify-between items-center">
+      <h1 class="text-2xl md:text-3xl font-bold text-soft-deep">Vallen's Porto
+      </h1>
+      <nav class="hidden md:block">
+        <ul class="flex space-x-6 font-medium text-gray-600">
+          <li><a href="#work" class="hover:text-soft-deep transition">Work</a></li>
+          <li><a href="#about" class="hover:text-soft-deep transition">About</a></li>
+          <li><a href="#contact" class="hover:text-soft-deep transition">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="md:hidden text-gray-600">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="py-24 px-6 md:px-12 relative">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl md:text-6xl font-black mb-6 animate-fade-in-up">
+        <span class="text-gradient-pink">DESIGNER</span> × <span class="text-soft-deep">DREAMER</span>
+      </h2>
+      <p class="text-lg md:text-xl text-gray-500 max-w-2xl mx-auto mb-10 animate-fade-in-up" style="animation-delay: 0.2s;">
+        I create digital spaces that feel calm, clear, and full of meaning—like the quiet morning in a city you’ve never visited before.
+      </p>
+      <a 
+        href="#work" 
+        class="btn-pink inline-block font-medium py-3 px-8 rounded-full text-soft-deep hover:text-white transition"
+        style="animation-delay: 0.4s; animation: fade-in-up 0.8s ease-out forwards;"
+      >
+        SEE MY DREAMS →
+      </a>
+    </div>
+  </section>
+
+  <!-- Work Section -->
+  <!-- Work Section -->
+<section id="work" class="py-20 px-6 md:px-12">
+  <div class="max-w-6xl mx-auto">
+    <h3 class="text-3xl font-bold text-center mb-8 text-soft-deep animate-fade-in-up">🌸 FEATURED WORK</h3>
+    <div class="flex space-x-6 overflow-x-auto pb-4 hide-scrollbar">
+      <!-- Project 1 -->
+      <div class="glass flex-shrink-0 w-80 p-6 rounded-xl border border-soft-light hover:border-soft-deep transition group">
+        <div class="w-full h-40 bg-soft-mid rounded mb-4 flex items-center justify-center text-soft-deep font-medium">
+          Mood App
+        </div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Travel Journal App</h4>
+        <p class="text-gray-500 text-sm">A minimal journaling app that helps you capture moments—not just photos—through thoughtful prompts and clean layouts.</p>
+      </div>
+      <!-- Project 2 -->
+      <div class="glass flex-shrink-0 w-80 p-6 rounded-xl border border-soft-light hover:border-soft-deep transition group">
+        <div class="w-full h-40 bg-soft-deep rounded mb-4 flex items-center justify-center text-white font-medium">
+          Branding
+        </div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Brand Identity: Lokal Kopi</h4>
+        <p class="text-gray-500 text-sm">Simple, honest branding for a small local coffee shop—no noise, just warmth and character.</p>
+      </div>
+      <!-- Project 3 -->
+      <div class="glass flex-shrink-0 w-80 p-6 rounded-xl border border-soft-light hover:border-soft-deep transition group">
+        <div class="w-full h-40 bg-soft-light rounded mb-4 flex items-center justify-center text-soft-deep font-medium">
+          Website
+        </div>
+        <h4 class="text-xl font-semibold text-gray-800 mb-2">Personal Portfolio (this one!)</h4>
+        <p class="text-gray-500 text-sm">A website I built myself: soft, minimal, and true to how I see the world.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- About Section -->
+<section id="about" class="py-20 px-6 md:px-12 bg-soft-light">
+  <div class="max-w-4xl mx-auto text-center">
+    <h3 class="text-3xl font-bold mb-6 text-soft-deep animate-fade-in-up">WHO AM I?</h3>
+    
+    <!-- Photo Frame -->
+    <div class="mb-6 flex justify-center animate-fade-in-up" style="animation-delay: 0.05s;">
+      <div class="glass w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-2 border-white shadow-sm">
+        <img 
+          src="vallen67.jpeg" 
+          alt="Vallen" 
+          class="w-full h-full object-cover"
+        />
+      </div>
+    </div>
+
+    <p class="text-gray-600 mb-8 leading-relaxed animate-fade-in-up" style="animation-delay: 0.1s;">
+      Hi! I’m Vallen—a vocational high school student who believes good design is minimal but meaningful, much like solo travel: quiet on the surface, rich with stories underneath.<br><br>
+      I’m drawn to small details: the way books are stacked in a secondhand shop, shadows on a train platform, or how fonts look under golden-hour light. These quiet moments shape how I design—simple, but never empty.<br><br>
+      When I’m not designing, you’ll find me on a bus to a new town, earphones in, camera in hand, with a cold brew by my side.
+    </p>
+    <div class="flex justify-center space-x-4 animate-fade-in-up" style="animation-delay: 0.2s;">
+      <span class="px-4 py-2 bg-soft-mid rounded-full text-soft-deep font-medium">Canva</span>
+      <span class="px-4 py-2 bg-soft-light rounded-full text-soft-deep font-medium">React</span>
+      <span class="px-4 py-2 bg-soft-deep text-white rounded-full font-medium">Illustrator</span>
+    </div>
+  </div>
+</section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-6 md:px-12">
+    <div class="max-w-2xl mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-6 text-soft-deep animate-fade-in-up">LET’S CHAT 💬</h3>
+      <p class="text-gray-500 mb-8 animate-fade-in-up" style="animation-delay: 0.1s;">
+        Got a collaboration idea? Want to swap travel recommendations? Or just feel like talking about life and dreams over digital notes?
+        I’m here—with an open mind and a heart that’s soft but strong.
+        keep it soft but strong 💕
+      </p>
+      <a 
+        href="mailto:hello@Vallen's Porto" 
+        class="btn-pink inline-block font-medium py-3 px-8 rounded-full text-soft-deep hover:text-white transition"
+        style="animation-delay: 0.2s; animation: fade-in-up 0.8s ease-out forwards;"
+      >
+        SEND A NOTE 💌
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 px-6 text-center text-gray-400 text-sm border-t border-soft-light">
+    Crafted with calm, curiosity, and a cup of coffee • © 2026 Vallen
+  </footer>
+</body>
+</html>
